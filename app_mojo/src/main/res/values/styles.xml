@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Light or not? -->
-    <style name="MojoLauncher" parent="@style/Theme.AppCompat.NoActionBar">
+    <style name="AzeriLauncher" parent="@style/Theme.AppCompat.NoActionBar">
         <item name="windowNoTitle">true</item>
         <item name="windowActionBar">false</item>
         <item name="android:windowContentOverlay">@null</item>
@@ -10,65 +10,16 @@
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
         <item name="android:textSize">@dimen/_12ssp</item>
         <item name="dialogCornerRadius">0dp</item>
-        <item name="android:seekBarStyle">@style/MojoLauncher.SeekBar</item>
-        <item name="seekBarStyle">@style/MojoLauncher.SeekBar</item>
-        <item name="android:switchStyle">@style/MojoLauncher.Switch</item>
-        <item name="switchStyle">@style/MojoLauncher.Switch</item>
-        <item name="buttonStyle">@style/MojoLauncher.Button</item>
-        <item name="android:buttonStyleToggle">@style/MojoLauncher.Button.Toggle</item>
+        <item name="android:seekBarStyle">@style/AzeriLauncher.SeekBar</item>
+        <item name="seekBarStyle">@style/AzeriLauncher.SeekBar</item>
+        <item name="android:switchStyle">@style/AzeriLauncher.Switch</item>
+        <item name="switchStyle">@style/AzeriLauncher.Switch</item>
+        <item name="buttonStyle">@style/AzeriLauncher.Button</item>
+        <item name="android:buttonStyleToggle">@style/AzeriLauncher.Button.Toggle</item>
     </style>
 
-    <style name="MojoLauncher.AppTheme" parent="MojoLauncher"/>
+    <style name="AzeriLauncher.AppTheme" parent="AzeriLauncher"/>
 
-    <style name="MojoLauncher.SeekBar" parent="Widget.AppCompat.SeekBar">
+    <style name="AzeriLauncher.SeekBar" parent="Widget.AppCompat.SeekBar">
         <item name="android:progressDrawable">@drawable/minepb_progress</item>
         <item name="android:thumb">@drawable/mineknob_on_unfiltered</item>
-        <item name="android:thumbOffset">0dp</item>
-        <item name="android:maxHeight">4dp</item>
-        <item name="android:minHeight">4dp</item>
-    </style>
-
-    <style name="MojoLauncher.Switch" parent="Widget.AppCompat.CompoundButton.Switch">
-        <item name="track">@drawable/mineknob_track_mask_unfiltered</item>
-        <item name="trackTint">@color/mineknob_track_tint</item>
-        <item name="trackTintMode">multiply</item>
-        <item name="android:thumb">@drawable/mineknob_switch</item>
-        <item name="switchMinWidth">40dp</item>
-    </style>
-
-    <style name="MojoLauncher.Button" parent="Widget.AppCompat.Button">
-        <item name="android:background">@drawable/button_flat</item>
-    </style>
-
-    <style name="MojoLauncher.Button.Toggle" parent="MojoLauncher.Button">
-        <item name="android:background">@drawable/button_flat_toggle</item>
-    </style>
-
-
-    <style name="LauncherFragment_Divider">
-        <item name="android:layout_width">@dimen/padding_tiny</item>
-        <item name="android:layout_height">0dp</item>
-        <item name="android:background">@color/divider</item>
-    </style>
-
-    <style name="LauncherMenuButton" parent="Widget.AppCompat.Button">
-        <item name="android:background">?android:attr/selectableItemBackground</item>
-    </style>
-
-    <style name="LauncherMenuButton.Universal" parent="LauncherMenuButton">
-        <item name="android:layout_height">@dimen/_66sdp</item>
-    </style>
-
-    <style name="ThickDivider">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/_1sdp</item>
-        <item name="android:background">?android:attr/listDivider</item>
-    </style>
-
-    <item name="dimension_tracker" type="id" />
-    <style name="DimensionTracker">
-        <item name="android:id">@id/dimension_tracker</item>
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">match_parent</item>
-    </style>
-</resources>
